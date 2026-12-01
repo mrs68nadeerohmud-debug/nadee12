@@ -1,0 +1,6 @@
+{
+  "name": "แบบประเมินปัญหาการนอนหลับ (ISI)",
+  "description": "เว็บแอปพลิเคชันประเมินปัญหาการนอนหลับ (Insomnia Severity Index) พร้อมระบบสมาชิก แปลผลอัตโนมัติ แดชบอร์ดสถิติ และบันทึกข้อมูลลง Google Sheets",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
